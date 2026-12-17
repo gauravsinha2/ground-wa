@@ -1,0 +1,15 @@
+WhatsApp Backup for Windows
+
+This personal utility is supplied as source and a portable executable for
+the project owner. No third-party executable or library is distributed
+in this archive. No additional public redistribution license is granted
+by this notice. Obtain permission from the respective rights holders
+before redistributing any software.
+
+Windows and .NET Framework are Microsoft components installed separately.
+Android SDK Platform Tools, including adb.exe and its supporting DLLs,
+must be obtained separately and used under Google's applicable SDK terms.
+
+WhatsApp, Android and Windows belong to their respective owners. This is
+an independent utility. It is not affiliated with or endorsed by those
+companies. No guarantee of completeness, decryption or recovery is made.
